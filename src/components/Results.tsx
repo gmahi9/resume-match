@@ -222,10 +222,9 @@ function ComponentBar({ label, score, weight }: { label: string; score: number |
 function Bar({ value, label }: { value: number; label: string }) {
   const width = Math.max(0, Math.min(100, value));
   return (
-    <svg className="bar" viewBox="0 0 100 8" role="img" aria-label={label} preserveAspectRatio="none">
-      <rect className="bar-track" x="0" y="0" width="100" height="8" rx="4" />
-      <rect className="bar-fill" x="0" y="0" width={width} height="8" rx="4" />
-    </svg>
+    <div className="bar" role="img" aria-label={label}>
+      <span className="bar-fill" style={{ width: `${width}%` }} />
+    </div>
   );
 }
 
