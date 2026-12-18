@@ -22,7 +22,6 @@
   },
   "dependencies": {
     "@fontsource/source-sans-3": "^5.2.6",
-    "@fontsource/source-serif-4": "^5.2.6",
     "@huggingface/transformers": "^4.3.2",
     "mammoth": "^1.10.0",
     "pdfjs-dist": "4.10.38",
